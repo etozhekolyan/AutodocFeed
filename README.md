@@ -8,14 +8,18 @@
 
 <!-- Сюда добавить гифку с iPhone -->
 <p align="center">
-  <img src="docs/demo-iphone.gif" alt="Демонстрация на iPhone" width="320" />
+  <img src="docs/iPhoneDemo.png" alt="Демонстрация на iPhone" width="320" />
+</p>
+
+<p align="center">
+  <img src="docs/iPhoneDemo2.png" alt="Демонстрация на iPhone" width="320" />
 </p>
 
 ### iPad
 
 <!-- Сюда добавить гифку с iPad -->
 <p align="center">
-  <img src="docs/demo-ipad.gif" alt="Демонстрация на iPad" width="720" />
+  <img src="docs/iPadDemo.png" alt="Демонстрация на iPad" width="720" />
 </p>
 
 ## Стек
