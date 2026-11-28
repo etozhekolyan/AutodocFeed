@@ -2,26 +2,6 @@
 
 Тестовое задание — iOS-приложение ленты новостей на базе публичного API Autodoc (`https://webapi.autodoc.ru/api/news`). Поддерживает iPhone и iPad в одной сборке (universal), двухколоночный интерфейс на планшете, пагинацию и офлайн-кэш прочитанных статей.
 
-## Демо
-
-### iPhone
-
-<!-- Сюда добавить гифку с iPhone -->
-<p align="center">
-  <img src="docs/iPhoneDemo.png" alt="Демонстрация на iPhone" width="320" />
-</p>
-
-<p align="center">
-  <img src="docs/iPhoneDemo2.png" alt="Демонстрация на iPhone" width="320" />
-</p>
-
-### iPad
-
-<!-- Сюда добавить гифку с iPad -->
-<p align="center">
-  <img src="docs/iPadDemo.png" alt="Демонстрация на iPad" width="720" />
-</p>
-
 ## Стек
 
 - **Swift 5**, **UIKit**, iOS 18+
@@ -63,6 +43,25 @@ AutodocFeed/
 
 1. Открыть `AutodocFeed.xcodeproj` в Xcode 16+.
 2. Выбрать схему `AutodocFeed` и симулятор iPhone или iPad на iOS 18+.
-3. `Cmd+R`.
 
 Тесты: `Cmd+U` (цель `AutodocFeedTests`).
+
+## Демо
+
+### iPhone
+
+<!-- Сюда добавить гифку с iPhone -->
+<p align="center">
+  <img src="docs/iPhoneDemo.png" alt="Демонстрация на iPhone" width="320" />
+</p>
+
+<p align="center">
+  <img src="docs/iPhoneDemo2.png" alt="Демонстрация на iPhone" width="320" />
+</p>
+
+### iPad
+
+<!-- Сюда добавить гифку с iPad -->
+<p align="center">
+  <img src="docs/iPadDemo.png" alt="Демонстрация на iPad" width="720" />
+</p>
